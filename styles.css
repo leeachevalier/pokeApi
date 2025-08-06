@@ -1,0 +1,112 @@
+body{
+    background-image: url(img/pooooke.gif);
+    background-repeat: no-repeat;
+    background-size: cover;
+    margin: 0;
+    height: 100vh;
+    align-items: center;
+    justify-content: center;
+    
+    text-align: center;
+
+}
+
+.titulo{
+  display: block;
+  margin: 0 auto;
+  max-width: 80%;
+  width: 500px;
+  height: auto;
+  margin-top: 20px;
+}
+
+.modal {
+  display: none;
+  position: fixed;
+  z-index: 999;
+  left: 0; top: 0;
+  width: 100%; height: 100%;
+  background-color: rgba(0, 0, 0, 0.93);
+  border-radius: 16px;
+  box-shadow: 0 0 30px rgba(255,255,255,0.2);
+}
+
+#boton {
+  background-color: #ffcb05;      
+  border: 2px solid #3b4cca;       
+  color: #3b4cca;
+  padding: 8px 16px;
+  border-radius: 10px;
+  font-weight: bold;
+  cursor: pointer;
+  font-family: 'Verdana', sans-serif;
+  transition: all 0.3s ease;
+}
+
+#boton:hover{
+  background-color: #3b4cca;
+  color: #fff;
+  box-shadow: 0, 0, 10px #ffcb05;
+  transform: scale(1.05);
+}
+
+#buscador{
+  padding: 10px;
+  font-size: 14px;
+  border: 2px solid #3b4cca;
+  border-radius: 8px;
+  outline: none;
+}
+
+.modal-contenido {
+  background-image: url(img/cartaaa.png);
+  background-size: contain;
+  background-position: center 5px;
+  background-repeat: no-repeat;
+  margin: 5% auto;
+  padding: 20px;
+  width: 90%;
+  max-width: 500px;
+  border-radius: 10px;
+  text-align: center;
+  position: relative;
+  animation: aparecer 0.3s ease-out;
+}
+
+@keyframes aparecer {
+  from { transform: scale(0.9); opacity: 0; }
+  to { transform: scale(1); opacity: 1; }
+}
+
+.cerrar {
+  font-size: 50px;
+  font-weight: bold;
+  color: white;
+  cursor: pointer;
+  position: absolute;
+  top: -40px;
+  right: 70px;
+  transition: transform 0.2s, color 0.2s;
+}
+
+.cerrar:hover {
+  color: whitesmoke;
+  transform: scale(2.0) rotate(10deg);
+}
+
+#pokeinfo img {
+  width: 150px;
+}
+
+
+.modal-contenido h2 {
+
+margin-top: 5px;
+}
+   
+.modal-contenido p {
+  position: relative;
+  top: 20px;
+
+
+}
